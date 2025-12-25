@@ -1,0 +1,1 @@
+amount=int(input("PLEASE ENTER THE AMOU
